@@ -8,7 +8,7 @@ Govwind is a minimal block theme that combines WordPress block templates with a 
 
 ## Requirements
 
-- WordPress 5.9+
+- WordPress 7.1+
 - Node.js (for the asset build)
 - [Advanced Custom Fields](https://www.advancedcustomfields.com/) — used by features in `inc/acf/`
 
